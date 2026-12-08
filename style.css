@@ -1,0 +1,110 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: #f3f8f6;
+    color: #102e2d;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    padding: 35px 30px;
+    background: #f8faf9;
+    border: 1px solid #c5ded8;
+    border-radius: 20px;
+}
+
+.progresso-container {
+    margin-bottom: 35px;
+}
+
+.progresso-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 13px;
+}
+
+.progresso-barra {
+    height: 6px;
+    background: #cce9e3;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progresso-preenchido {
+    width: 33.33%;
+    height: 100%;
+    background: #098765;
+}
+
+h1 {
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+p {
+    margin-bottom: 30px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #526562;
+}
+
+#formInscricao {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.campo label {
+    font-size: 14px;
+}
+
+.campo input {
+    width: 100%;
+    height: 45px;
+    padding: 0 12px;
+    border: 1px solid #cde5df;
+    border-radius: 6px;
+    background: transparent;
+    font-size: 14px;
+}
+
+button {
+    height: 48px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 6px;
+    background: #098765;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 28px 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
