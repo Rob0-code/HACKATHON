@@ -43,7 +43,7 @@ export default function ProgressIndicator({
           />
         ))}
       </div>
-      <p>Passo {currentStep} de {totalSteps}</p>
+      
     </div>
   );
 }

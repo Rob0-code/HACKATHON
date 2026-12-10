@@ -28,6 +28,25 @@
   text-decoration: underline;
 }
 
+.objetivo-card__header {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.objetivo-card__header .plan-card__back {
+  margin-bottom: 0;
+}
+
+.objetivo-card__brand {
+  position: absolute;
+  left: 50%;
+  margin: 0;
+  color: #102e2d;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
 .plan-card__back:focus-visible,
 .plan-form__submit:focus-visible,
 .plan-form input:focus-visible {

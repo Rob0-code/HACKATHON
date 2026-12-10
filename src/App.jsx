@@ -1,5 +1,5 @@
 import { Navigate, Route, Routes } from 'react-router-dom';
-import { HomePage, PlanPage } from './components/index.js';
+import { HomePage, Objetivo, PlanPage } from './components/index.js';
 
 /**
  * Centraliza as rotas da aplicação. Novas telas podem ser adicionadas aqui.
@@ -9,6 +9,7 @@ export default function App() {
     <Routes>
       <Route path="/" element={<HomePage />} />
       <Route path="/planeje" element={<PlanPage />} />
+      <Route path="/objetivo" element={<Objetivo />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   );

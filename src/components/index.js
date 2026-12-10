@@ -2,5 +2,6 @@
 export { default as FormField } from './FormField.jsx';
 export { default as GoalCard } from './GoalCard.jsx';
 export { default as HomePage } from './HomePage.jsx';
+export { default as Objetivo } from './Objetivo.jsx';
 export { default as PlanPage } from './PlanPage.jsx';
 export { default as ProgressIndicator } from './ProgressIndicator.jsx';

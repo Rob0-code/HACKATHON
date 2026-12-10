@@ -13,6 +13,7 @@ const goals = [
     iconClass: 'fa-solid fa-arrow-trend-up',
     title: 'Meu Dinheiro Crescendo',
     description: 'Para fazer seu dinheiro render mais.',
+    to: '/objetivo',
   },
   {
     iconClass: 'bi bi-heart',

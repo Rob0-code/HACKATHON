@@ -1,10 +1,17 @@
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import FormField from './FormField.jsx';
 import ProgressIndicator from './ProgressIndicator.jsx';
 import './PlanPage.css';
 
 /** Tela de coleta dos primeiros dados para o planejamento do futuro. */
 export default function PlanPage() {
+  const navigate = useNavigate();
+
+  function handleSubmit(event) {
+    event.preventDefault();
+    navigate('/objetivo');
+  }
+
   return (
     <main className="plan-page">
       <section className="plan-card" aria-labelledby="plan-title">
@@ -26,7 +33,7 @@ export default function PlanPage() {
         </p>
 
         {/* Mantém a validação nativa do HTML que existia no formulário original. */}
-        <form className="plan-form" id="formInscricao" method="get">
+        <form className="plan-form" id="formInscricao" onSubmit={handleSubmit}>
           <FormField
             id="idade"
             name="idade"

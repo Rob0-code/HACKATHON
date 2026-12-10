@@ -1,0 +1,47 @@
+
+.toggle-container {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: fit-content;
+  align-items: center;
+  gap: 4px;
+  margin: 0 auto;
+  padding: 4px;
+  background: #E2E7E5;
+  border-radius: 12px;
+}
+
+.toggle-container::before {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  left: 4px;
+  width: calc((100% - 12px) / 2);
+  border-radius: 9px;
+  background: #fff;
+  content: "";
+  pointer-events: none;
+  transition: transform 220ms ease;
+}
+
+.toggle-container[data-selected="1"]::before {
+  transform: translateX(calc(100% + 4px));
+}
+
+.toggle-container button {
+  position: relative;
+  z-index: 1;
+  border: none;
+  background: transparent;
+  padding: 10px 30px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  color: #111;
+  transition: color 220ms ease;
+}
+
+.toggle-container button.active {
+}
