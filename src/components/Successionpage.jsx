@@ -16,7 +16,7 @@ export default function Successionpage() {
             <span aria-hidden="true">←</span>
           </Link>
 
-          <h1 id="succession-title">Sucesso</h1>
+          <h1 id="succession-title">Sucessão</h1>
 
           {/* Mantém o título centralizado mesmo com o botão de voltar. */}
           <span className="succession-card__header-spacer" aria-hidden="true" />
