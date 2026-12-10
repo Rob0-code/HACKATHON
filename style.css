@@ -9,12 +9,14 @@
 body {
     min-height: 100vh;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     padding: 20px;
     background: #f3f8f6;
     color: #102e2d;
 }
+
 
 .container {
     width: 100%;
@@ -107,4 +109,62 @@ button {
     h1 {
         font-size: 23px;
     }
+}
+
+.progresso {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 25px 0 15px;
+}
+
+.etapas {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.etapa {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #d9dfe0;
+}
+
+.etapa.ativa {
+    width: 38px;
+    border-radius: 20px;
+    background-color: #14b89a;
+}
+
+.progresso p {
+    font-size: 15px;
+    color: #777;
+    margin: 0;
+}
+
+/*Guilherme*/
+
+header{
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    max-width: 450px;
+}
+
+.centralizar {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.centralizar p {
+    margin: 0;
+}
+
+main {
+    width: 100%;
+    max-width: 450px;
 }
