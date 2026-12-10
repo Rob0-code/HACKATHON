@@ -19,6 +19,7 @@ const goals = [
     iconClass: 'bi bi-heart',
     title: 'Herança para Quem Você Ama',
     description: 'Para proteger o futuro da sua família.',
+    to: '/succession',
   },
 ];
 
