@@ -5,3 +5,4 @@ export { default as HomePage } from './HomePage.jsx';
 export { default as Objetivo } from './Objetivo.jsx';
 export { default as PlanPage } from './PlanPage.jsx';
 export { default as ProgressIndicator } from './ProgressIndicator.jsx';
+export { default as Successionpage } from './Successionpage.jsx';
