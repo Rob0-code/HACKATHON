@@ -1,0 +1,107 @@
+.plan-page {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #f3f8f6;
+  color: #102e2d;
+}
+
+.plan-card {
+  width: 100%;
+  max-width: 450px;
+  padding: 35px 30px;
+  border: 1px solid #c5ded8;
+  border-radius: 20px;
+  background: #f8faf9;
+}
+
+.plan-card__back {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #098765;
+  text-decoration: none;
+}
+
+.plan-card__back:hover {
+  text-decoration: underline;
+}
+
+.plan-card__back:focus-visible,
+.plan-form__submit:focus-visible,
+.plan-form input:focus-visible {
+  outline: 3px solid rgb(9 135 101 / 30%);
+  outline-offset: 2px;
+}
+
+.plan-card__section-title {
+  margin: 0 0 22px;
+  font-size: 22px;
+}
+
+.plan-card__heading {
+  margin: 0 0 12px;
+  font-size: 26px;
+  line-height: 1.2;
+}
+
+.plan-card__description {
+  margin: 0 0 30px;
+  color: #526562;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.plan-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-field label {
+  font-size: 14px;
+}
+
+.form-field input {
+  width: 100%;
+  height: 45px;
+  padding: 0 12px;
+  border: 1px solid #cde5df;
+  border-radius: 6px;
+  background: transparent;
+  font-size: 14px;
+}
+
+.plan-form__submit {
+  height: 48px;
+  margin-top: 8px;
+  border: 0;
+  border-radius: 6px;
+  background: #098765;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 160ms ease;
+}
+
+.plan-form__submit:hover {
+  background: #076e53;
+}
+
+@media (max-width: 480px) {
+  .plan-card {
+    padding: 28px 20px;
+  }
+
+  .plan-card__heading {
+    font-size: 23px;
+  }
+}

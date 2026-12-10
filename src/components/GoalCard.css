@@ -1,0 +1,77 @@
+.goal-card-link,
+.goal-card-link:visited,
+.goal-card-link:hover,
+.goal-card-link:active {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.goal-card-link,
+.goal-card-wrapper {
+  width: 100%;
+  max-width: 400px;
+}
+
+.goal-card-link {
+  cursor: pointer;
+}
+
+.goal-card {
+  width: 100%;
+  padding: 20px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 3px 10px rgb(0 0 0 / 10%);
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.goal-card-link:hover .goal-card {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgb(0 0 0 / 12%);
+}
+
+.goal-card-link:focus-visible {
+  outline: 3px solid #14b89a;
+  outline-offset: 4px;
+  border-radius: 12px;
+}
+
+.goal-card__body {
+  display: flex;
+  min-height: 125px;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.goal-card__icon {
+  display: flex;
+  width: 45px;
+  height: 45px;
+  margin: 0 auto;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #d5f3ed;
+}
+
+.goal-card__icon i {
+  color: #14b89a;
+  font-size: 23px;
+  line-height: 1;
+}
+
+.goal-card__title {
+  margin: 15px 0 10px;
+  font-size: 18px;
+  text-align: center;
+}
+
+.goal-card__description {
+  margin: 0;
+  color: #526562;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+}
