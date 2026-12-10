@@ -108,3 +108,161 @@ button {
         font-size: 23px;
     }
 }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f6f8f7; 
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.texto-simples {
+    font-size: 20px;
+    font-weight: 200;
+    text-align: center;
+    margin: 0px 0;
+    margin-top: -10px;
+    margin-bottom: 10px;
+    line-height: 1;
+}
+
+.titu {
+    width: 100%;
+    text-align: center;
+    font-size: clamp(40px, 3vw, 36px);
+    font-weight: 700;
+    margin: 20px auto;
+    margin-top: -10px;
+}
+
+.sub-t{
+    width: 100%;
+    text-align: center;
+    font-weight: 700;
+    margin: 20px auto;
+    margin-top: -10px;
+    box-sizing: border-box;
+    font-size: clamp(22px, 3vw, 32px);
+
+}
+
+.conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.col {
+    margin-top: 0px;
+    width: 100%;
+    max-width: 400px;
+}
+.link-card {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.link-card:visited {
+    color: inherit;
+}
+
+.link-card:hover {
+    color: inherit;
+    cursor: pointer;
+}
+
+.link-card:active {
+    color: inherit;
+}
+
+.card {
+    width: 100%;
+    padding: 20px;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-height: 125px;
+}
+
+.card-title {
+    font-size: 18px;
+    margin: 15px 0 10px;
+    text-align: center;
+}
+
+.card-text {
+    font-size: 14px;
+    margin: 0;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.icone-seguranca {
+    width: 45px;
+    height: 45px;
+    background: #d5f3ed;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0 auto;
+}
+
+.icone-seguranca i {
+    font-size: 23px;
+    color: #14b89a;
+    line-height: 1;
+}
+
+.progresso {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 25px 0 15px;
+}
+
+.etapas {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.etapa {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #d9dfe0;
+}
+
+.etapa.ativa {
+    width: 38px;
+    border-radius: 20px;
+    background-color: #14b89a;
+}
+
+.progresso p {
+    font-size: 15px;
+    color: #777;
+    margin: 0;
+}
