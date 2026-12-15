@@ -15,9 +15,13 @@ export default function PlanPage() {
   return (
     <main className="plan-page">
       <section className="plan-card" aria-labelledby="plan-title">
-        <Link className="plan-card__back" to="/">
-          voltar
-        </Link>
+          <Link
+            className="succession-card__back"
+            to="/homepage"
+            aria-label="Voltar para o planejamento"
+          >
+            <span aria-hidden="true">←</span>
+          </Link>
 
         <h2 className="plan-card__section-title" id="plan-title">
           Planeje seu futuro

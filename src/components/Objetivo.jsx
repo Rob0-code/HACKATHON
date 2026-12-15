@@ -9,9 +9,13 @@ export default function Objetivo() {
         <main className="plan-page">
             <section className="plan-card objetivo-card" aria-labelledby="objetivo-title">
                 <header className="objetivo-card__header">
-                    <Link className="plan-card__back" to="/">
-                        voltar
-                    </Link>
+          <Link
+            className="succession-card__back"
+            to="/homepage"
+            aria-label="Voltar para o planejamento"
+          >
+            <span aria-hidden="true">←</span>
+          </Link>
                     <p className="objetivo-card__brand">Yoka Seguros</p>
                 </header>
 
