@@ -10,7 +10,7 @@ export default function Successionpage() {
         <header className="succession-card__header">
           <Link
             className="succession-card__back"
-            to="/planeje"
+            to="/homepage"
             aria-label="Voltar para o planejamento"
           >
             <span aria-hidden="true">←</span>
