@@ -6,3 +6,4 @@ export { default as Objetivo } from './Objetivo.jsx';
 export { default as PlanPage } from './PlanPage.jsx';
 export { default as ProgressIndicator } from './ProgressIndicator.jsx';
 export { default as Successionpage } from './Successionpage.jsx';
+export { default as Choice } from './Choice.jsx';

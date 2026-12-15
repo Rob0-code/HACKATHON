@@ -39,9 +39,9 @@ export default function Successionpage() {
           </p>
         </div>
 
-        <Link className="succession-card__button" to="/recomendacoes">
-          Ver Recomendações
-        </Link>
+      <Link className="succession-card__button" to="/choice">
+        Ver Recomendações
+      </Link>
       </section>
     </main>
   );
