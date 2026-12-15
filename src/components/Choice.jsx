@@ -1,10 +1,12 @@
 
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import './Choice.css';
 
 export default function Choice() {
   const [menuAberto, setMenuAberto] = useState(false);
+
+  const navigate = useNavigate();
 
   return (
     <main className="succession-page">
@@ -25,6 +27,7 @@ export default function Choice() {
             <div className="choice-menu-container">
               <button
                 className="choice-menu-button"
+                type="button"
                 onClick={() => setMenuAberto(!menuAberto)}
                 aria-label="Abrir opções"
                 aria-expanded={menuAberto}
@@ -34,15 +37,24 @@ export default function Choice() {
 
               {menuAberto && (
                 <div className="choice-dropdown">
-                  <button onClick={() => setMenuAberto(false)}>
+                  <button
+                    type="button"
+                    onClick={() => setMenuAberto(false)}
+                  >
                     Ver detalhes
                   </button>
 
-                  <button onClick={() => setMenuAberto(false)}>
+                  <button
+                    type="button"
+                    onClick={() => setMenuAberto(false)}
+                  >
                     Ajuda
                   </button>
 
-                  <button onClick={() => setMenuAberto(false)}>
+                  <button
+                    type="button"
+                    onClick={() => setMenuAberto(false)}
+                  >
                     Fechar menu
                   </button>
                 </div>
@@ -102,7 +114,10 @@ export default function Choice() {
 
             </div>
 
-            <button className="choice-details-button">
+            <button
+              className="choice-details-button"
+              type="button"
+            >
               Ver Detalhes
             </button>
 
@@ -148,7 +163,10 @@ export default function Choice() {
 
             </div>
 
-            <button className="choice-details-button">
+            <button
+              className="choice-details-button"
+              type="button"
+            >
               Ver Detalhes
             </button>
 
@@ -157,7 +175,11 @@ export default function Choice() {
         </div>
 
         {/* BOTÃO DE CONTRATAÇÃO */}
-        <button className="choice-contract-button">
+        <button
+          className="choice-contract-button"
+          type="button"
+          onClick={() => navigate('/cadastro')}
+        >
           Quero contratar
         </button>
 
